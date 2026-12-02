@@ -52,7 +52,7 @@ LitTraceAI implements the literature review workflow as a modular processing pip
 - **Functional units** group related operations within each module, such as document parsing, evidence organisation, or generated content inspection.
 - **Procedures** carry out the individual processing operations within each functional unit. Each procedure consumes data, performs an operation, and produces an output that can feed another procedure within the same unit, another functional unit, or a subsequent module.
 
-This flow connects paper preparation in Module 1, review generation in Module 2, and interactive inspection in Module 3. 
+The following architecture diagram illustrates how paper preparation in Module 1, review generation in Module 2, and interactive inspection in Module 3 are connected.
 
 ![LitTraceAI overall architecture](./images/LitTraceAI_Architecture_General.png)
 
@@ -62,6 +62,8 @@ This flow connects paper preparation in Module 1, review generation in Module 2,
 - **Process.** Converts the selected papers into a consistent collection of sentence-level evidence by extracting literature review text and bibliographic information, aligning identifiers across papers and references, and preparing the text for analysis.
 - **Output.** An enriched paper-level dataset, a bibliographic-reference dataset with standardised identifiers, and literature review sentences in their original and coreference-resolved forms. These supply Module 2 with structured evidence and its associated paper information.
 
+The following diagram shows how the functional units and procedures in Module 1 transform the selected papers into structured sentence-level evidence.
+
 ![LitTraceAI Module 1 architecture](./images/LitTraceAI_Architecture_Module1.png)
 
 ### Module 2 : Literature Analysis & Synthesis
@@ -69,6 +71,8 @@ This flow connects paper preparation in Module 1, review generation in Module 2,
 - **Input.** Source sentences and their associated paper information prepared by Module 1.
 - **Process.** Uses the rhetorical roles of source sentences to organise evidence by theme, prioritise relevant material, compare findings across studies, and synthesise structured review sections while preserving links to the sources.
 - **Output.** A literature review draft organised by section headings, with citations and provenance identifiers linking each generated sentence to the source sentences used to construct it.
+
+Building on the evidence prepared in Module 1, the following diagram illustrates how Module 2 organises, evaluates, and synthesises source sentences into a literature review draft.
 
 ![LitTraceAI Module 2 architecture](./images/LitTraceAI_Architecture_Module2.png)
 
@@ -78,14 +82,17 @@ This flow connects paper preparation in Module 1, review generation in Module 2,
 - **Process.** Examines how source evidence was used in each generated sentence and how well the citations support its claims, then brings the draft, evidence, and assessments together for interactive researcher inspection.
 - **Output.** A self-contained interactive HTML literature review in which researchers can inspect the source evidence, rhetorical roles, information transformations, and citation-support assessments associated with each generated sentence.
 
+The following diagram illustrates how Module 3 connects the generated draft with its source evidence and prepares the content for interactive inspection.
+
 ![LitTraceAI Module 3 architecture](./images/LitTraceAI_Architecture_Module3.png)
 
 ## 💻 Code Information
 
-The LitTraceAI processing pipeline is implemented using customised Python and R scripts, a fine-tuned Gemma 2 9B classifier, and large language models (LLMs). The table maps each procedure to its implementation. [Browse the implementation code](https://github.com/fcobolanos/LitTraceAI_Implementation/tree/main/code).
+The LitTraceAI processing pipeline is implemented using customised Python and R scripts, a fine-tuned Gemma 2 9B classifier, and large language models (LLMs). [Browse the implementation code](https://github.com/fcobolanos/LitTraceAI_Implementation/tree/main/code).
 
 To see which sources the pipeline used for each generated literature review, consult the selected papers and their corresponding TEI-XML files in the  [raw data directory](https://github.com/fcobolanos/LitTraceAI_Implementation/tree/main/raw%20data).
 
+The following table maps the procedures within each module and functional unit to their corresponding implementation, including scripts, classifiers, and language models.
 
 | Module | Functional unit | Procedure | Implementation |
 | --- | --- | --- | --- |
@@ -110,17 +117,32 @@ To see which sources the pipeline used for each generated literature review, con
 
 **Sentence Role Classification.** The fine-tuned Gemma 2 9B script classifies each segmented sentence into one of the seven rhetorical categories defined by the annotation schema in Section 3.2.2. [View the Gemma classifier notebook](https://github.com/fcobolanos/Classifying-the-Components-of-a-Literature-Review/blob/main/code/fine-tuning/LRO_ft_Gemma.ipynb).
 
-**Model selection.** GPT-4o implements the procedures that rely on an LLM, with DeepSeek-R1 used for Sentence Relevance Assessment. During development, a preliminary heuristic evaluation for model selection ran the complete LitTraceAI pipeline on ten cases across three disciplines (five in computer science, three in business, and two in psychology). It considered Mistral, Sonnet, OLMo, GPT-4o, and DeepSeek-R1. GPT-4o and DeepSeek-R1 gave the best results for their respective procedures. The expert evaluation reported in subsequent chapters was conducted separately.
+**Model selection.** GPT-4o implements the procedures that rely on an LLM, with DeepSeek-R1 used for Sentence Relevance Assessment. During development, a preliminary heuristic evaluation for model selection ran the complete LitTraceAI pipeline on ten cases across three disciplines (five in computer science, three in business, and two in psychology). It considered Mistral, Sonnet, OLMo, GPT-4o, and DeepSeek-R1. GPT-4o and DeepSeek-R1 gave the best results for their respective procedures. The expert evaluation presented below was conducted separately.
 
 **LLM calls.** Each procedure that uses an LLM makes exactly one call to its assigned model per execution.
 
 **Prompt design and temperature.** The prompt template for each LLM-based procedure was refined iteratively following Berryman and Ziegler (2024). The temperature was set to `0` for consistency. During the preliminary evaluation, values above `0` changed the scientific terminology in generated content, altering its intended meaning and reducing the quality of the affected procedures.
 
+## 🚀 Usage Instructions
+
+**1. Prerequisites**
+
+- Python 3.9 or higher for the Python scripts and notebooks.
+- R for the R scripts.
+- An OpenAI API key for GPT-4o calls.
+- Amazon Bedrock access with permission to invoke DeepSeek-R1 for Sentence Relevance Assessment (M2-P5).
+
+**2. Execution**
+
+1. Select the papers for your literature review. To reproduce a provided example, use the selected papers and their corresponding TEI-XML files in the [raw data directory](./raw%20data).
+2. Run the procedures sequentially in the order listed in the [Code Information table](#-code-information), from M1-P1 through M3-P3. Use the outputs of earlier procedures as inputs to later procedures where required. The [code directory](./code) contains the available scripts and notebooks.
+3. At **M2-P1 · Sentence Role Classification**, follow the **Fine-Tuning** instructions in the classifier repository before running the classification notebook. See [the classifier’s Usage Instructions](https://github.com/fcobolanos/Classifying-the-Components-of-a-Literature-Review#-usage-instructions).
+
 ## 🔄 Expert Evaluation Protocol
 
 The evaluation of LitTraceAI employed a convergent mixed-methods design, combining quantitative ratings with qualitative explanations and open-ended responses. Twenty-six experienced researchers contributed 27 evaluations.
 
-The evaluation protocol comprised three steps: Paper Collection, Evaluation Session, and Open Discussion.
+The following figure illustrates the three steps of the evaluation protocol: Paper Collection, Evaluation Session, and Open Discussion.
 
 ![Expert evaluation protocol showing paper collection, the evaluation session, and open discussion](./images/Evaluation_Protocol.png)
 
@@ -335,21 +357,6 @@ The Open Discussion examined broader expert feedback on LitTraceAI, including co
 These findings informed the development of a research agenda for advancing AI-Assisted Literature Review. The complete qualitative findings and resulting research agenda are available in the complementary repository:
 
 **[LitTraceAI Evaluations — Expert Feedback and Research Agenda](https://github.com/fcobolanos/LitTraceAI_Evaluations)**
-
-## 🚀 Usage Instructions
-
-**1. Prerequisites**
-
-- Python 3.9 or higher for the Python scripts and notebooks.
-- R for the R scripts.
-- An OpenAI API key for GPT-4o calls.
-- Amazon Bedrock access with permission to invoke DeepSeek-R1 for Sentence Relevance Assessment (M2-P5).
-
-**2. Execution**
-
-1. Select the papers for your literature review. To reproduce a provided example, use the selected papers and their corresponding TEI-XML files in the [raw data directory](./raw%20data).
-2. Run the procedures sequentially in the order listed in the [Code Information table](#-code-information), from M1-P1 through M3-P3. Use the outputs of earlier procedures as inputs to later procedures where required. The [code directory](./code) contains the available scripts and notebooks.
-3. At **M2-P1 · Sentence Role Classification**, follow the **Fine-Tuning** instructions in the classifier repository before running the classification notebook. See [the classifier’s Usage Instructions](https://github.com/fcobolanos/Classifying-the-Components-of-a-Literature-Review#-usage-instructions).
 
 ## 🚀 Explore the Interactive Examples
 
