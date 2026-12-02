@@ -4,18 +4,7 @@ Source: Francisco Joseph Bolanos Burgos (2026), *Generative AI for Supporting Li
 
 ## Evaluation protocol (Chapter 5, §5.3, pp. 162–168)
 
-```mermaid
-flowchart LR
- A["Step 0: Paper Collection"] --> B["Step 1: Evaluation Session"]
- B --> C["Step 2: Open Discussion"]
- A --> A1["Same paper set → ChatGPT, Partial Pipeline, Full Pipeline → anonymised reviews"]
- B --> B1["1.1 Expert background and writing practices"]
- B1 --> B2["1.2 Blind evaluation: overall quality and rationale"]
- B2 --> B3["1.3 Detailed evaluation: Full Pipeline"]
- C --> C1["Comparison, strengths, weaknesses, potential use, desired improvements"]
-```
-
-*Textual reconstruction of the supplied evaluation protocol figure.*
+![Original expert evaluation protocol: paper collection, evaluation session and open discussion](../images/Evaluation_Protocol.png)
 
 - **Step 0:** Obtain informed consent and collect expert-selected research papers. Generate three reviews from the same set using ChatGPT, the Partial Pipeline (workflow guidance) and Full Pipeline (workflow and sentence-level rhetorical guidance). Anonymise outputs and send them for advance reading.
 - **Step 1.1:** Record research experience, discipline, publication record, literature review experience, English proficiency and scientific-writing practices (AI and non-AI tools).
