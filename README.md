@@ -1,4 +1,4 @@
-# LitTraceAI
+# LitTraceAI: An Architecture for Verifiable AI-Assisted Literature Review
 
 <p align="center">
   <a href="https://fcobolanos.github.io/LitTraceAI_Interface/"><img alt="Interactive Interface" src="https://img.shields.io/badge/Interactive_Interface-Explore-2563eb?style=for-the-badge"></a>
