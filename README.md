@@ -13,7 +13,22 @@ LitTraceAI takes as input a curated set of research papers previously selected b
 
 A key feature of LitTraceAI is its provenance mechanism, grounded in the principle of verifiability. It enables researchers to inspect how generated content was constructed, which source sentences were used, their rhetorical roles, how they were transformed, and the extent to which the cited evidence supports the generated claims. Through these mechanisms, LitTraceAI explores how AI can support researchers in synthesising scientific evidence while maintaining transparency, researcher agency, and human oversight.
 
-**Quick navigation:** [Overview](#-overview) · [Intended Use](#-intended-use-and-researcher-responsibility) · [Trustworthiness](#-trustworthiness-design-principles) · [Workflow](#-literature-review-workflow) · [Architecture](#-implementation-architecture) · [Code](#-code-information) · [Usage](#-usage-instructions) · [Evaluation Protocol](#-expert-evaluation-protocol) · [Evaluation Results](#-expert-evaluation-results) · [Interactive Examples](#-explore-the-interactive-examples)
+## Repository Organisation
+
+This repository is organised into the following sections, covering the conceptual foundations, design principles, architecture, implementation, and expert evaluation of LitTraceAI.
+
+| Section | Description |
+|---|---|
+| [Overview](#-overview) | Introduces the conceptual and methodological foundations guiding the design of LitTraceAI. |
+| [Intended Use and Researcher Responsibility](#-intended-use-and-researcher-responsibility) | Defines the intended scope of the prototype and the responsibilities researchers retain when using AI-generated literature reviews. |
+| [Trustworthiness Design Principles](#-trustworthiness-design-principles) | Explains how robustness, transparency, and accountability inform the design of LitTraceAI. |
+| [Literature Review Workflow](#-literature-review-workflow) | Describes the literature review activities supported by LitTraceAI and their relationship to the AI-Assisted Literature Review framework. |
+| [Implementation Architecture](#-implementation-architecture) | Presents the proposed modular architecture, its functional units, procedures, and data flows. |
+| [Code Information](#-code-information) | Maps the architectural procedures to their corresponding scripts, classifiers, and language models. |
+| [Usage Instructions](#-usage-instructions) | Provides the technical prerequisites and instructions for executing the prototype's processing pipeline. |
+| [Expert Evaluation Protocol](#-expert-evaluation-protocol) | Describes the mixed-methods research design and procedures used to evaluate LitTraceAI with domain experts. |
+| [Expert Evaluation Results](#-expert-evaluation-results) | Presents the quantitative and qualitative findings, including comparative assessments, detailed evaluations of LitTraceAI-generated reviews, and links to expert feedback. |
+| [Explore the Interactive Examples](#-explore-the-interactive-examples) | Provides access to 26 generated literature reviews across 12 research fields, enabling readers to inspect source evidence, sentence-level provenance, and citation support. |
 
 ## 📖 Overview
 
