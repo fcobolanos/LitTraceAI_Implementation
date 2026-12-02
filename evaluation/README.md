@@ -2,7 +2,7 @@
 
 Source: Francisco Joseph Bolanos Burgos (2026), *Generative AI for Supporting Literature Reviews in Research Papers*, The Open University, Chapters 5–7. Page numbers below refer to printed thesis pages.
 
-## Evaluation protocol (Chapter 5, §5.3, pp. 162–168)
+## Evaluation protocol (§5.3, pp. 162–168)
 
 ![Original expert evaluation protocol: paper collection, evaluation session and open discussion](../images/Evaluation_Protocol.png)
 
@@ -10,9 +10,9 @@ Source: Francisco Joseph Bolanos Burgos (2026), *Generative AI for Supporting Li
 - **Step 1.1:** Record research experience, discipline, publication record, literature review experience, English proficiency and scientific-writing practices (AI and non-AI tools).
 - **Step 1.2:** Experts independently rate each anonymised review on a five-point overall-quality scale and explain their ratings. Experts do not directly rank the approaches.
 - **Step 1.3:** Non-blind detailed evaluation of the Full Pipeline: rate each heading-description pair for Heading Representativeness; select one section and rate Structure and Logical Flow, Critical Analysis and Coverage, with explanations.
-- **Step 2:** Semi-structured open discussion about comparison with other GenAI tools, strengths, weaknesses, potential use in research practice and desired features. Results of this step are reported in Chapter 8, outside the scope of this page.
+- **Step 2:** Semi-structured open discussion about comparison with other GenAI tools, strengths, weaknesses, potential use in research practice and desired features. Results of this step are outside the scope of this page.
 
-## Chapter 6 — Comparative Performance Evaluation Results
+## Comparative Performance Evaluation Results
 
 ### Quantitative results (§6.1, Tables 6.2–6.4)
 
@@ -68,7 +68,7 @@ Three themes and ten quality criteria were derived inductively through reflexive
 
 See Appendices J–N for the thematic framework, indicators, rubrics and detailed analysis.
 
-## Chapter 7 — Quality Criteria Evaluation Results
+## Quality Criteria Evaluation Results
 
 ### Quantitative results (§7.1.1, Table 7.3)
 
@@ -113,6 +113,6 @@ Coverage aligned directly with the intended definition of Heading Representative
 
 ### Section-level qualitative evidence and limitations
 
-Comments for these three criteria were generally brief and confirmed ratings without enough elaboration for reflexive thematic analysis. Consequently, Chapter 7 does not establish the extent of alignment between experts' reasoning and the predefined criteria for these three dimensions. The positive distributions reflect perceived quality within the evaluated cases, not independently verified factual accuracy or generalisable performance.
+Comments for these three criteria were generally brief and confirmed ratings without enough elaboration for reflexive thematic analysis. Consequently, the analysis does not establish the extent of alignment between experts' reasoning and the predefined criteria for these three dimensions. The positive distributions reflect perceived quality within the evaluated cases, not independently verified factual accuracy or generalisable performance.
 
 The results support the value of workflow and rhetorical guidance while retaining researcher responsibility for verification, critical judgement and revision. Only aggregate findings are presented here; no participant-level data are included.
