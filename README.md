@@ -116,21 +116,103 @@ To see which sources the pipeline used for each generated literature review, con
 
 **Prompt design and temperature.** The prompt template for each LLM-based procedure was refined iteratively following Berryman and Ziegler (2024). The temperature was set to `0` for consistency. During the preliminary evaluation, values above `0` changed the scientific terminology in generated content, altering its intended meaning and reducing the quality of the affected procedures.
 
-## 📊 Expert Evaluation and Results
+## 🧪 Expert Evaluation Protocol
 
-LitTraceAI was assessed through 27 expert evaluations using a blind comparison of ChatGPT, the Partial Pipeline and the Full Pipeline, followed by a detailed evaluation of the Full Pipeline and an open discussion.
+The expert evaluation used a **convergent mixed-methods design**, combining five-point quantitative ratings with qualitative explanations and semi-structured discussion. **Twenty-six researchers contributed 27 evaluations**. The process had three steps, illustrated in the original evaluation protocol figure.
 
-| Overall quality | Good or Excellent |
-| --- | ---: |
-| Full Pipeline | 23/27 (85.19%) |
-| Partial Pipeline | 14/27 (51.85%) |
-| ChatGPT | 5/27 (18.52%) |
+![Expert evaluation protocol: paper collection, evaluation session and open discussion](./images/Evaluation_Protocol.png)
 
-The detailed evaluation rated 83% of heading-description pairs Extremely or Very Representative. Structure and Logical Flow, Critical Analysis and Coverage received Good or Excellent ratings in 81.48%, 88.89% and 100% of cases, respectively.
+### Step 0 · Paper Collection
 
-[Explore the evaluation protocol and quantitative and qualitative results (Chapters 6 and 7)](./evaluation/README.md), including the ten empirically grounded literature review quality criteria and the limitations of the qualitative evidence.
+Experts provided research papers relevant to their area of expertise. The same set of papers was used to generate three literature reviews using **ChatGPT (baseline)**, **Partial LitTraceAI** and **Full LitTraceAI**. The three outputs were anonymised as Reviews A, B and C, then sent for advance reading.
 
-These results describe expert judgements within the evaluated cases, rather than guarantees of factual accuracy or generalisable superiority.
+### Step 1 · Evaluation Session
+
+**1.1 Expert background and scientific-writing practices.** Researchers reported their discipline, research and publication experience, familiarity with writing and reviewing literature reviews, English proficiency, and use of AI and non-AI scientific-writing tools.
+
+**1.2 Blind evaluation of three anonymised reviews.** Experts independently rated the overall scholarly quality of each output on a five-point scale (Very Poor to Excellent), explaining each rating. The identities of the three systems were hidden.
+
+**1.3 Detailed evaluation of Full LitTraceAI.** Experts evaluated the disclosed Full Pipeline output, including **Heading Representativeness** of the heading–description pairs. Each expert also selected one review section to rate **Structure and Logical Flow**, **Critical Analysis** and **Coverage**, with qualitative explanations.
+
+### Step 2 · Open Discussion
+
+The semi-structured discussion addressed comparisons with other GenAI tools, LitTraceAI's strengths and weaknesses, potential research uses, and desired improvements. Detailed open-discussion results are covered in **Chapter 8** of the thesis and in the [LitTraceAI Evaluations repository](https://github.com/fcobolanos/LitTraceAI_Evaluations).
+
+## 📊 Chapter 6 · Comparative Performance Evaluation Results
+
+### Quantitative results
+
+**Overall quality ratings** (Table 6.2; 27 evaluations per approach):
+
+| Approach | Excellent | Good | Fair | Poor | Very Poor | Good or Excellent |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Full LitTraceAI | 7 | 16 | 2 | 2 | 0 | **23/27 (85.19%)** |
+| Partial LitTraceAI | 0 | 14 | 9 | 3 | 1 | **14/27 (51.85%)** |
+| ChatGPT | 0 | 5 | 14 | 6 | 2 | **5/27 (18.52%)** |
+
+A post-hoc comparison of independently assigned ratings found that **Full LitTraceAI was uniquely highest-rated in 18 cases**, and tied for highest in the other nine (eight ties with Partial LitTraceAI and one three-way tie). The Partial Pipeline was rated higher than ChatGPT in 14 cases, tied in 12 and lower in one (Tables 6.3–6.4). Experts did **not** directly rank the approaches.
+
+### Qualitative results
+
+Experts' rating rationales were examined through reflexive thematic analysis (§6.2).
+
+| Approach | Patterns identified in the experts' explanations |
+| --- | --- |
+| **Full LitTraceAI** | Stronger thematic integration, coherent organisation, cross-study synthesis, literature coverage and research-gap identification. Some outputs still exhibited source fidelity, attribution and analytical-depth problems. |
+| **Partial LitTraceAI** | Stronger reviews had useful thematic organisation, but weaker examples showed fragmentation, limited synthesis and detail, inconsistent coverage, attribution problems or technical-language issues. |
+| **ChatGPT** | Some outputs offered a basic structure, but experts noted insufficient detail, weaker synthesis, questionable or unsupported claims and references, terminology problems and organisational weaknesses. |
+
+Experts also applied **five implicit considerations** (Table 6.6): pragmatic utility; a critical trade-off in judgement; amplification of errors already in source papers; selective acceptance of generated insights; and the value of verifiability even where factual correctness still needs checking.
+
+### Ten empirically grounded quality criteria
+
+The thematic analysis of rating explanations yielded **three themes and ten criteria** (§6.3):
+
+| Theme | Criteria | Coded occurrences (within-theme) |
+| --- | --- | --- |
+| **Content Completeness and Credibility** | Coverage; Citation Accuracy; Citation Distribution; Crosschecking | 43; 12; 11; 2 |
+| **Quality Coherence and Academic Discourse** | Critical Analysis; Logical Flow; Logical Structure | 25; 22; 16 |
+| **Stylistic and Technical Rigour** | Academic Language Usage; Narrative Tone; Language Quality | 10; 4; 2 |
+
+Frequencies reflect **coded occurrences, not distinct participants**. This framework characterises what experts considered high-quality scholarly literature reviews; it is not a claim that the prototype automatically satisfies all ten criteria. Detailed indicators and evaluation rubrics are supplied in the thesis appendices.
+
+## 📈 Chapter 7 · Quality Criteria Evaluation Results
+
+### Quantitative results
+
+**Heading Representativeness** (Table 7.3; 95 heading–description ratings across 27 evaluations):
+
+| Rating | Number | Reported percentage |
+| --- | ---: | ---: |
+| Extremely Representative | 40 | 42% |
+| Very Representative | 39 | 41% |
+| Moderately Representative | 12 | 13% |
+| Slightly Representative | 4 | 4% |
+| Not at all Representative | 0 | 0% |
+
+**79/95 (approximately 83%)** were rated Extremely or Very Representative. Experts identified no important missing heading.
+
+**Section-level criteria** (Tables 7.7–7.9; 27 ratings per criterion):
+
+| Criterion | Excellent | Good | Fair | Poor | Very Poor | Good or Excellent |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Structure and Logical Flow | 11 | 11 | 5 | 0 | 0 | **22/27 (81.48%)** |
+| Critical Analysis | 11 | 13 | 2 | 1 | 0 | **24/27 (88.89%)** |
+| Coverage | 18 | 9 | 0 | 0 | 0 | **27/27 (100%)** |
+
+### Qualitative results
+
+**Heading Representativeness.** Explanations tended to match the rubric: highly representative descriptions accurately covered core themes and offered depth; lower-rated descriptions omitted important material, lacked depth or contained inaccuracies. The analysis identified **Coverage** (inclusion of core themes, comprehensive detail, incomplete or incorrect descriptions and insufficient depth) and **Academic Language Usage** (incorrect terminology) as relevant themes (Tables 7.4–7.6).
+
+Experts also discussed contextual factors: efficiency gains, reliance on background sections, incomplete source information, inferential reasoning limits, the scope and relevance of selected papers, and broader disciplinary expectations (Table 7.5).
+
+**Structure and Logical Flow, Critical Analysis and Coverage.** Explanations for these three section-level criteria were generally brief. The dissertation therefore does **not** claim sufficient qualitative detail to establish how consistently the experts interpreted all three evaluation criteria (§7.2).
+
+### Interpretation and limitations
+
+The evaluations indicate that **workflow guidance combined with rhetorical sentence structures improved expert-perceived review quality in these cases**, with positive assessments of organisation, synthesis and coverage. The evaluations are descriptive and context-dependent; they do not establish generalisable superiority, independent factual accuracy or automated citation correctness. Researchers remain responsible for verifying cited evidence and revising generated content.
+
+For full tables, coded frequencies, methodological notes and chapter references, see the [detailed evaluation documentation](./evaluation/README.md). The related [LitTraceAI Evaluations repository](https://github.com/fcobolanos/LitTraceAI_Evaluations) provides a complementary research-agenda presentation.
 
 ## 🚀 Usage Instructions
 
