@@ -116,6 +116,22 @@ To see which sources the pipeline used for each generated literature review, con
 
 **Prompt design and temperature.** The prompt template for each LLM-based procedure was refined iteratively following Berryman and Ziegler (2024). The temperature was set to `0` for consistency. During the preliminary evaluation, values above `0` changed the scientific terminology in generated content, altering its intended meaning and reducing the quality of the affected procedures.
 
+## 📊 Expert Evaluation and Results
+
+LitTraceAI was assessed through 27 expert evaluations using a blind comparison of ChatGPT, the Partial Pipeline and the Full Pipeline, followed by a detailed evaluation of the Full Pipeline and an open discussion.
+
+| Overall quality | Good or Excellent |
+| --- | ---: |
+| Full Pipeline | 23/27 (85.19%) |
+| Partial Pipeline | 14/27 (51.85%) |
+| ChatGPT | 5/27 (18.52%) |
+
+The detailed evaluation rated 83% of heading-description pairs Extremely or Very Representative. Structure and Logical Flow, Critical Analysis and Coverage received Good or Excellent ratings in 81.48%, 88.89% and 100% of cases, respectively.
+
+[Explore the evaluation protocol and quantitative and qualitative results (Chapters 6 and 7)](./evaluation/README.md), including the ten empirically grounded literature review quality criteria and the limitations of the qualitative evidence.
+
+These results describe expert judgements within the evaluated cases, rather than guarantees of factual accuracy or generalisable superiority.
+
 ## 🚀 Usage Instructions
 
 **1. Prerequisites**
