@@ -136,9 +136,9 @@ Experts provided research papers relevant to their area of expertise. The same s
 
 ### Step 2 · Open Discussion
 
-The semi-structured discussion addressed comparisons with other GenAI tools, LitTraceAI's strengths and weaknesses, potential research uses, and desired improvements. Detailed open-discussion results are covered in **Chapter 8** of the thesis and in the [LitTraceAI Evaluations repository](https://github.com/fcobolanos/LitTraceAI_Evaluations).
+The semi-structured discussion addressed comparisons with other GenAI tools, LitTraceAI's strengths and weaknesses, potential research uses, and desired improvements. Detailed open-discussion results are available in the [LitTraceAI Evaluations repository](https://github.com/fcobolanos/LitTraceAI_Evaluations).
 
-## 📊 Chapter 6 · Comparative Performance Evaluation Results
+## 📊 Comparative Performance Evaluation Results
 
 ### Quantitative results
 
@@ -176,7 +176,7 @@ The thematic analysis of rating explanations yielded **three themes and ten crit
 
 Frequencies reflect **coded occurrences, not distinct participants**. This framework characterises what experts considered high-quality scholarly literature reviews; it is not a claim that the prototype automatically satisfies all ten criteria. Detailed indicators and evaluation rubrics are supplied in the thesis appendices.
 
-## 📈 Chapter 7 · Quality Criteria Evaluation Results
+## 📈 Quality Criteria Evaluation Results
 
 ### Quantitative results
 
@@ -212,7 +212,7 @@ Experts also discussed contextual factors: efficiency gains, reliance on backgro
 
 The evaluations indicate that **workflow guidance combined with rhetorical sentence structures improved expert-perceived review quality in these cases**, with positive assessments of organisation, synthesis and coverage. The evaluations are descriptive and context-dependent; they do not establish generalisable superiority, independent factual accuracy or automated citation correctness. Researchers remain responsible for verifying cited evidence and revising generated content.
 
-For full tables, coded frequencies, methodological notes and chapter references, see the [detailed evaluation documentation](./evaluation/README.md). The related [LitTraceAI Evaluations repository](https://github.com/fcobolanos/LitTraceAI_Evaluations) provides a complementary research-agenda presentation.
+For full tables, coded frequencies and methodological notes, see the [detailed evaluation documentation](./evaluation/README.md). The related [LitTraceAI Evaluations repository](https://github.com/fcobolanos/LitTraceAI_Evaluations) provides a complementary research-agenda presentation.
 
 ## 🚀 Usage Instructions
 
