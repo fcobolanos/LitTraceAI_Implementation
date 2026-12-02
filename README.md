@@ -1,6 +1,19 @@
 # LitTraceAI
 
-This repository implements LitTraceAI (Literature Traceability using Artificial Intelligence), a prototype tool based on retrieval-augmented generation (RAG). It drafts literature review sections based on the papers researchers selected to conduct the literature review. LitTraceAI supports **researcher agency** through sentence-level inspection of source evidence, its rhetorical roles and transformations, and citation support.
+<p align="center">
+  <a href="https://fcobolanos.github.io/LitTraceAI_Interface/"><img alt="Interactive Interface" src="https://img.shields.io/badge/Interactive_Interface-Explore-2563eb?style=for-the-badge"></a>
+  <a href="#-implementation-architecture"><img alt="Architecture" src="https://img.shields.io/badge/Architecture-View-475569?style=for-the-badge"></a>
+  <a href="#-expert-evaluation-protocol"><img alt="Evaluation Protocol" src="https://img.shields.io/badge/Evaluation_Protocol-View-475569?style=for-the-badge"></a>
+  <a href="#-expert-evaluation-results"><img alt="Evaluation Results" src="https://img.shields.io/badge/Evaluation_Results-View-475569?style=for-the-badge"></a>
+</p>
+
+This repository presents the implementation of LitTraceAI (Literature Traceability using Artificial Intelligence), a prototype tool developed to operationalise a proposed architecture for AI-Assisted Literature Review using retrieval-augmented generation (RAG).
+
+LitTraceAI takes as input a curated set of research papers previously selected by domain experts and generates draft literature review sections. This approach focuses on the synthesis of scientific literature independently of the precision and recall challenges associated with literature retrieval and screening.
+
+A key feature of LitTraceAI is its provenance mechanism, grounded in the principle of verifiability. It enables researchers to inspect how generated content was constructed, which source sentences were used, their rhetorical roles, how they were transformed, and the extent to which the cited evidence supports the generated claims. Through these mechanisms, LitTraceAI explores how AI can support researchers in synthesising scientific evidence while maintaining transparency, researcher agency, and human oversight.
+
+**Quick navigation:** [Overview](#-overview) · [Intended Use](#-intended-use-and-researcher-responsibility) · [Trustworthiness](#-trustworthiness-design-principles) · [Workflow](#-literature-review-workflow) · [Architecture](#-implementation-architecture) · [Code](#-code-information) · [Usage](#-usage-instructions) · [Evaluation Protocol](#-expert-evaluation-protocol) · [Evaluation Results](#-expert-evaluation-results) · [Interactive Examples](#-explore-the-interactive-examples)
 
 ## 📖 Overview
 
