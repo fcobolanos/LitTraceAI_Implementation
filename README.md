@@ -7,7 +7,7 @@
   <a href="#-expert-evaluation-results"><img alt="Evaluation Results" src="https://img.shields.io/badge/Evaluation_Results-475569?style=for-the-badge"></a>
 </p>
 
-This repository documents the architecture, implementation, and expert evaluation of LitTraceAI (Literature Traceability using Artificial Intelligence), a research prototype developed to operationalise a proposed architecture for AI-Assisted Literature Review using retrieval-augmented generation (RAG).
+This repository documents the architecture, implementation, and expert evaluation of LitTraceAI (Literature Traceability using Artificial Intelligence), a research prototype developed to operationalise an architecture for AI-Assisted Literature Review using retrieval-augmented generation (RAG).
 
 LitTraceAI takes as input a curated set of research papers previously selected by domain experts and generates draft literature review sections. This approach focuses on the synthesis of scientific literature independently of the precision and recall challenges associated with literature retrieval and screening.
 
