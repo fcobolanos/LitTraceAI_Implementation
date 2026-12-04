@@ -35,7 +35,7 @@ This repository is organised into the following sections, covering the conceptua
 LitTraceAI combines AI-Assisted Literature Review (AILR) principales, the rhetorical structure of scientific writing, and trustworthiness principles to guide evidence organisation, synthesis, and researcher inspection.
 - **AILR principles.** Supports Literature Review Planning and Critical Synthesis and Knowledge Organisation, with researcher agency guiding draft inspection. [Explore the AILR framework](https://github.com/fcobolanos/RWG_Survey/tree/main).
 - **Rhetorical structure.** Uses a fine-tuned Gemma 2 9B classifier to identify the roles of sentences in source literature review sections, including study descriptions, results, limitations, and research gaps. [Explore the classifier](https://github.com/fcobolanos/Classifying-the-Components-of-a-Literature-Review).
-- **Thematic organisation.** Groups evidence under topic headings, following a concept-centric approach (Webster and Watson, 2002), and ranks sentences by relevance.
+- **Thematic organisation.** Groups evidence under topic headings, following a concept-centric approach ([Webster and Watson, 2002](https://www.jstor.org/stable/4132319)), and ranks sentences by relevance.
 - **Synthesis across studies.** Drafts sections with a topic overview, analysis of convergences and divergences, and research gap synthesis.
 - **Trustworthiness and inspection.** Prioritises robustness, transparency, and accountability through relevance ranking, sentence-level provenance, transformation labels, and citation-support assessments, helping researchers decide what to retain, revise, or reject.
 
@@ -45,13 +45,13 @@ LitTraceAI starts with a collection of relevant papers selected by the researche
 
 ## 🔍 Trustworthiness Design Principles
 
-LitTraceAI uses RAG to combine evidence from selected research papers with language model generation. Trustworthiness in RAG encompasses accuracy, reliability, fairness, transparency, accountability, and user privacy when integrating external knowledge into generated outputs (Ni et al., 2025). The framework guiding LitTraceAI identifies six dimensions: factuality, robustness, fairness, transparency, accountability, and privacy (Zhou et al., 2024b).
+LitTraceAI uses RAG to combine evidence from selected research papers with language model generation. Trustworthiness in RAG encompasses accuracy, reliability, fairness, transparency, accountability, and user privacy when integrating external knowledge into generated outputs ([Ni et al., 2025](https://arxiv.org/abs/2502.06872)). The framework guiding LitTraceAI identifies six dimensions: factuality, robustness, fairness, transparency, accountability, and privacy ([Zhou et al., 2024b](https://arxiv.org/abs/2409.10102)).
 
 LitTraceAI prioritises three of these dimensions through features that help researchers inspect and evaluate a generated review:
 
 - **Robustness through evidence ranking.** Source sentences are assessed and ranked by their relevance to each section heading. This prioritises evidence suited to the topic and reduces the influence of noisy or weakly relevant information on the synthesis.
 - **Transparency through sentence-level inspection.** Researchers can see which source sentences contributed to each generated sentence, their rhetorical roles, and how their information was transformed during synthesis. Transformation labels include reuse with minor edits, paraphrasing, summarisation, and critical references. The implementation code is also available for inspection.
-- **Accountability through verifiability.** Verifiability means grounding generated claims in supporting evidence and presenting them so that people can readily check that support (Zhang et al., 2025e). Validated provenance identifiers link generated sentences to exact source sentences. Automated citation-support assessments indicate full, partial, or no support, allowing researchers to review each assessment alongside the cited evidence.
+- **Accountability through verifiability.** Verifiability means grounding generated claims in supporting evidence and presenting them so that people can readily check that support ([Zhang et al., 2025e](https://aclanthology.org/2025.naacl-long.191/)). Validated provenance identifiers link generated sentences to exact source sentences. Automated citation-support assessments indicate full, partial, or no support, allowing researchers to review each assessment alongside the cited evidence.
 
 Together, these features support **researcher agency** and informed trust. Researchers can inspect how individual sentences were generated, assess their evidential support, and decide what to revise or retain. Citation-support assessments address whether the cited evidence substantiates a claim. Researchers remain responsible for checking factual accuracy and the suitability of the synthesis for their manuscript.
 
@@ -60,7 +60,7 @@ Together, these features support **researcher agency** and informed trust. Resea
 The workflow is grounded in **AI-Assisted Literature Review (AILR)**, which conceptualises AI support for the scholarly activities involved in developing a literature review while preserving researcher judgement and accountability. AILR encompasses Literature Discovery and Selection, Literature Review Planning, Critical Synthesis and Knowledge Organisation, and Iterative Development. [Explore the AILR framework](https://github.com/fcobolanos/RWG_Survey/tree/main).
 
 
-LitTraceAI implements **Literature Review Planning** through thematic headings and section organisation, and **Critical Synthesis and Knowledge Organisation** through rhetorical classification, evidence ranking, and synthesis across studies. Its Generation Inspection stage supports researcher agency within the **AI-in-the-Loop** paradigm, where researchers lead scholarly decisions and AI supplies supporting information and analysis (Natarajan et al., 2025). The pipeline takes researcher-selected papers as input and produces a draft for subsequent researcher evaluation and refinement.
+LitTraceAI implements **Literature Review Planning** through thematic headings and section organisation, and **Critical Synthesis and Knowledge Organisation** through rhetorical classification, evidence ranking, and synthesis across studies. Its Generation Inspection stage supports researcher agency within the **AI-in-the-Loop** paradigm, where researchers lead scholarly decisions and AI supplies supporting information and analysis ([Natarajan et al., 2025](https://ojs.aaai.org/index.php/AAAI/article/view/35083)). The pipeline takes researcher-selected papers as input and produces a draft for subsequent researcher evaluation and refinement.
 
 LitTraceAI translates these activities and the researcher agency principle into five processing and inspection stages, shown in the flowchart and outlined below.
 
@@ -397,14 +397,3 @@ These findings informed the development of a research agenda for advancing AI-As
 The interface catalogue lists **26 LitTraceAI-generated literature reviews across 12 research fields**. Choose a review to explore the generated sections, the source sentences behind individual claims, and the citation-support assessments.
 
 [Open the LitTraceAI Interface](https://fcobolanos.github.io/LitTraceAI_Interface/)
-
-## 📚 References
-
-The following works are cited in this README. Bibliographic details follow the reference list in *Generative AI for Supporting Literature Reviews in Research Papers* (Bolanos Burgos, 2026).
-
-- Natarajan, S., Mathur, S., Sidheekh, S., Stammer, W., and Kersting, K. (2025). Human-in-the-loop or AI-in-the-loop? Automate or collaborate? In *Proceedings of the AAAI Conference on Artificial Intelligence*, 39, 28594–28600.
-- Ni, B., Liu, Z., Wang, L., Lei, Y., Zhao, Y., Cheng, X., Zeng, Q., Dong, L., Xia, Y., Kenthapadi, K., et al. (2025). Towards trustworthy retrieval augmented generation for large language models: A survey. *arXiv preprint* arXiv:2502.06872. https://arxiv.org/abs/2502.06872
-- Webster, J., and Watson, R. T. (2002). Analyzing the past to prepare for the future: Writing a literature review. *MIS Quarterly*, 26(2), xiii–xxiii.
-- Zhang, J., Marone, M., Li, T., Van Durme, B., and Khashabi, D. (2025e). Verifiable by design: Aligning language models to quote from pre-training data. In *Proceedings of the 2025 Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics: Human Language Technologies (Volume 1: Long Papers)*, 3748–3768.
-- Zhou, Y., Liu, Y., Li, X., Jin, J., Qian, H., Liu, Z., Li, C., Dou, Z., Ho, T.-Y., and Yu, P. S. (2024b). Trustworthiness in retrieval-augmented generation systems: A survey. *arXiv preprint* arXiv:2409.10102. https://arxiv.org/abs/2409.10102
-
