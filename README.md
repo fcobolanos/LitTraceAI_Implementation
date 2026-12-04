@@ -397,3 +397,14 @@ These findings informed the development of a research agenda for advancing AI-As
 The interface catalogue lists **26 LitTraceAI-generated literature reviews across 12 research fields**. Choose a review to explore the generated sections, the source sentences behind individual claims, and the citation-support assessments.
 
 [Open the LitTraceAI Interface](https://fcobolanos.github.io/LitTraceAI_Interface/)
+
+## 📚 References
+
+The following works are cited in this README. Bibliographic details follow the reference list in *Generative AI for Supporting Literature Reviews in Research Papers* (Bolanos Burgos, 2026).
+
+- Natarajan, S., Mathur, S., Sidheekh, S., Stammer, W., and Kersting, K. (2025). Human-in-the-loop or AI-in-the-loop? Automate or collaborate? In *Proceedings of the AAAI Conference on Artificial Intelligence*, 39, 28594–28600.
+- Ni, B., Liu, Z., Wang, L., Lei, Y., Zhao, Y., Cheng, X., Zeng, Q., Dong, L., Xia, Y., Kenthapadi, K., et al. (2025). Towards trustworthy retrieval augmented generation for large language models: A survey. *arXiv preprint* arXiv:2502.06872. https://arxiv.org/abs/2502.06872
+- Webster, J., and Watson, R. T. (2002). Analyzing the past to prepare for the future: Writing a literature review. *MIS Quarterly*, 26(2), xiii–xxiii.
+- Zhang, J., Marone, M., Li, T., Van Durme, B., and Khashabi, D. (2025e). Verifiable by design: Aligning language models to quote from pre-training data. In *Proceedings of the 2025 Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics: Human Language Technologies (Volume 1: Long Papers)*, 3748–3768.
+- Zhou, Y., Liu, Y., Li, X., Jin, J., Qian, H., Liu, Z., Li, C., Dou, Z., Ho, T.-Y., and Yu, P. S. (2024b). Trustworthiness in retrieval-augmented generation systems: A survey. *arXiv preprint* arXiv:2409.10102. https://arxiv.org/abs/2409.10102
+
